@@ -8,6 +8,13 @@
     <atom:link href="https://brief.rola.fyi/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- FEED_ITEMS -->
     <item>
+        <title>EVA Tech Brief | 2026-12-02</title>
+        <link>https://brief.rola.fyi/2026-12-02</link>
+        <guid>https://brief.rola.fyi/2026-12-02</guid>
+        <pubDate>2026-12-02T19:30:00+05:00</pubDate>
+        <description>OpenAI and AWS expand enterprise AI partnership | AWS AI Factories brings Claude into customer data centers | Docker Sandboxes flaw could expose AI API keys</description>
+    </item>
+    <item>
         <title>EVA Tech Brief | 2026-12-01</title>
         <link>https://brief.rola.fyi/2026-12-01</link>
         <guid>https://brief.rola.fyi/2026-12-01</guid>
