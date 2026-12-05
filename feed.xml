@@ -8,6 +8,13 @@
     <atom:link href="https://brief.rola.fyi/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- FEED_ITEMS -->
     <item>
+        <title>EVA Tech Brief | 2026-12-05</title>
+        <link>https://brief.rola.fyi/2026-12-05</link>
+        <guid>https://brief.rola.fyi/2026-12-05</guid>
+        <pubDate>2026-12-05T19:30:00+05:00</pubDate>
+        <description>Anthropic pretraining curve joins the frontier-model discussion | TikTok and PTA extend digital safety partnership | Veeam flaws face active exploitation</description>
+    </item>
+    <item>
         <title>EVA Tech Brief | 2026-12-04</title>
         <link>https://brief.rola.fyi/2026-12-04</link>
         <guid>https://brief.rola.fyi/2026-12-04</guid>
