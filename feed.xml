@@ -8,6 +8,13 @@
     <atom:link href="https://brief.rola.fyi/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- FEED_ITEMS -->
     <item>
+        <title>EVA Tech Brief | 2026-12-13</title>
+        <link>https://brief.rola.fyi/2026-12-13</link>
+        <guid>https://brief.rola.fyi/2026-12-13</guid>
+        <pubDate>2026-12-13T19:30:00+05:00</pubDate>
+        <description>Intel's large-cache gaming CPU surfaces in early benchmarks | PTA completes telecom quality survey phase in five Sindh districts | StormBamboo uses flood-themed phishing to deliver Sliver</description>
+    </item>
+    <item>
         <title>EVA Tech Brief | 2026-12-12</title>
         <link>https://brief.rola.fyi/2026-12-12</link>
         <guid>https://brief.rola.fyi/2026-12-12</guid>
