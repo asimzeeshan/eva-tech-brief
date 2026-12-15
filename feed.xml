@@ -8,6 +8,13 @@
     <atom:link href="https://brief.rola.fyi/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- FEED_ITEMS -->
     <item>
+        <title>EVA Tech Brief | 2026-12-15</title>
+        <link>https://brief.rola.fyi/2026-12-15</link>
+        <guid>https://brief.rola.fyi/2026-12-15</guid>
+        <pubDate>2026-12-15T19:30:00+05:00</pubDate>
+        <description>NemesIIS worm spreads across ASP.NET servers; IIS2Bleed also exploited | OpenAI ships Skydive desktop automation for macOS</description>
+    </item>
+    <item>
         <title>EVA Tech Brief | 2026-12-14</title>
         <link>https://brief.rola.fyi/2026-12-14</link>
         <guid>https://brief.rola.fyi/2026-12-14</guid>
