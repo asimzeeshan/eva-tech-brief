@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVA Tech Brief | 2026-12-17</title>
+    <meta name="description" content="Google releases Titanium cybersecurity model | Active exploitation hits Cisco VPNs, FortiWeb and Barracuda gateways | GitLab ships critical ExifTool code-execution fix">
+    <meta property="og:title" content="EVA Tech Brief | 2026-12-17">
+    <meta property="og:description" content="Google releases Titanium cybersecurity model | Active exploitation hits Cisco VPNs, FortiWeb and Barracuda gateways | GitLab ships critical ExifTool code-execution fix">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://brief.rola.fyi/2026-12-17">
+    <meta property="article:published_time" content="2026-12-17T19:30:00+05:00">
+    <link rel="alternate" type="application/rss+xml" title="EVA Tech Brief" href="/feed.xml">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>EVA Tech Brief<span class="tag">IT/DevOps</span></h1>
+            <div class="date">2026-12-17 - 7:30 PM PKT</div>
+        </header>
+        <nav>
+            <a href="/">Archive</a>
+            <a href="/feed.xml">RSS</a>
+        </nav>
+
+        <section class="pillar-llm">
+            <h2>Frontier LLMs</h2>
+            <div class="item">
+            <h3>Google releases Titanium cybersecurity model</h3>
+            <p>Access is limited to partners. Google reports researchers used it to discover over 100 zero-days in 48 hours.</p>
+            <div class="source"><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank">TechCrunch</a></div>
+        </div>
+
+        </section>
+
+        <section class="pillar-gpu">
+            <h2>GPUs and Silicon</h2>
+            
+        </section>
+
+        <section class="pillar-cloud">
+            <h2>Cloud and Infra</h2>
+            
+        </section>
+
+        <section class="pillar-pakistan">
+            <h2>Pakistan Tech</h2>
+            
+        </section>
+
+        <section class="pillar-security">
+            <h2>Security</h2>
+            <div class="item">
+            <h3>Active exploitation hits Cisco VPNs, FortiWeb and Barracuda gateways</h3>
+            <p>Cisco ASA/FTD CVE-2026-131524 enables unauthenticated root code execution through affected remote-access VPN configurations: install the vendor's current fixed release and investigate exposed devices, since September hardening fixes this CVE but does not cover four newly disclosed VPN flaws. FortiWeb CVE-2026-142383 is being used to create persistent administrators: upgrade the relevant branch to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 or later, audit admin accounts, and rotate credentials and TLS keys if compromised. Barracuda also reports active exploitation of a critical ESG flaw with root access, persistent files and erased logs; apply its released patch and investigate affected appliances.</p>
+            <div class="source"><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" target="_blank">The Hacker News</a><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/" target="_blank">BleepingComputer</a><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html" target="_blank">The Hacker News</a></div>
+        </div>
+<div class="item">
+            <h3>vCenter, ONLYOFFICE, SAP and Drupal face live exploitation</h3>
+            <p>CISA flags exploited vCenter authentication bypass CVE-2026-123903 and ONLYOFFICE command execution CVE-2026-142119: apply the vendor's fixed vCenter release for your branch, including 8.0 U3m or 9.0.2.0300, and upgrade ONLYOFFICE Workspace to 12.9.0 or later. SAP NetWeaver AS ABAP and ABAP Platform CVE-2026-120017 lets attackers impersonate privileged users through SAML authentication bypass; deploy SAP's November fix and review exposed SAML services for intrusion. Drupal reports active exploitation of its core JSON:API module to expose restricted content; sites using that module should install the newly released security update for their branch.</p>
+            <div class="source"><a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/" target="_blank">BleepingComputer</a><a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" target="_blank">The Hacker News</a><a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" target="_blank">The Hacker News</a></div>
+        </div>
+<div class="item">
+            <h3>IIS exploitation continues; Linux Dirty Wrap and Oracle24Shell need patching</h3>
+            <p>Microsoft reports exploitation of HTTP.sys information-disclosure flaw IIS2Bleed, CVE-2026-145705, which already has a patch; separately, the DOJ confirms a breach attributed to NemesIIS exploitation, reinforcing the need to prioritize exposed Windows web infrastructure. Linux kTLS flaw Dirty Wrap, CVE-2026-145930, has a public local-root exploit and conditional container escapes, but no publicly reported attacks in the source: deploy your distribution's fixed kernel and reboot, prioritizing shared runners and container hosts. Oracle24Shell, CVE-2026-127507, permits unauthenticated command execution through Oracle XML DB: update to 19.33 or 23.26.4 or later, or the December security update for 21.x; until patched, restrict TCP 1521 to trusted clients and block unused XDB HTTP access.</p>
+            <div class="source"><a href="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/" target="_blank">SecurityWeek</a><a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" target="_blank">BleepingComputer</a><a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html" target="_blank">The Hacker News</a><a href="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/" target="_blank">BleepingComputer</a></div>
+        </div>
+
+        </section>
+
+        <section class="pillar-dev">
+            <h2>Dev Tools</h2>
+            <div class="item">
+            <h3>GitLab ships critical ExifTool code-execution fix</h3>
+            <p>CVE-2026-151084 allows crafted image metadata to execute Perl code under certain conditions, affecting GitLab's bundled ExifTool. Upgrade CE/EE to 19.6.4, 19.5.11 or 19.4.13; self-compiled installations must also use ExifTool 13.68 or later and the updated GitLab arguments. GitLab.com is already remediated.</p>
+            <div class="source"><a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html" target="_blank">The Hacker News</a></div>
+        </div>
+
+        </section>
+
+        <footer>
+            <span>EVA Tech Brief | 2026-12-17</span>
+            <a href="/">All Briefs</a>
+        </footer>
+    </div>
+</body>
+</html>
