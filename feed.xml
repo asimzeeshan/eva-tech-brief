@@ -8,6 +8,13 @@
     <atom:link href="https://brief.rola.fyi/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- FEED_ITEMS -->
     <item>
+        <title>EVA Tech Brief | 2026-12-18</title>
+        <link>https://brief.rola.fyi/2026-12-18</link>
+        <guid>https://brief.rola.fyi/2026-12-18</guid>
+        <pubDate>2026-12-18T19:30:00+05:00</pubDate>
+        <description>Mistral releases Nano and Flash 5 open-weight models | Azure outage traced to security scan triggering a dormant Host Agent bug | Active exploitation hits Barracuda ESG, PingAM and Drupal; SonicWall also reports suspected attempts</description>
+    </item>
+    <item>
         <title>EVA Tech Brief | 2026-12-17</title>
         <link>https://brief.rola.fyi/2026-12-17</link>
         <guid>https://brief.rola.fyi/2026-12-17</guid>
